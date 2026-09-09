@@ -13,12 +13,12 @@ Screenshot of WinPEAS banner:
 Screenshot of output:
 <img width="1569" height="837" alt="Screenshot 2026-09-07 at 10 45 34 PM" src="https://github.com/user-attachments/assets/4134f005-d23a-4c3c-87a4-1920beac3495" />
 
-Commands used:
-Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Bypass -Force
-mkdir WinPEAS
-Add-MpPreference -ExclusionPath "C:\Users\champuser\WinPEAS"
-curl -L -O https://github.com/...
-Get-FileHash .\winPEASx64.exe
+Commands used:  
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Bypass -Force  
+mkdir WinPEAS  
+Add-MpPreference -ExclusionPath "C:\Users\champuser\WinPEAS"  
+curl -L -O https://github.com/...  
+Get-FileHash .\winPEASx64.exe  
 
 Later edit,
 Set-MpPreference -DisableRealtimeMonitoring $true
@@ -190,4 +190,4 @@ No submission
 # Submission Set Six
 3 Vulnerabilities
 
-I was unable to get a single one of these to work properly.  Using net start would give me an access denied error, the msi one simply would never connect, and I'm frankly all too frustrated from trying.  I will try again later.
+Video: https://youtu.be/3PWtpYgpaNA
