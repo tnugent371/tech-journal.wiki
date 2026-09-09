@@ -4,6 +4,7 @@ Windows Privilege Escalation
 
 
 # Submission Set One
+Download and run WinPEAS
 
 Screenshot of WinPEAS banner:
 <img width="1023" height="751" alt="Screenshot 2026-09-08 at 7 09 32 PM" src="https://github.com/user-attachments/assets/f8a092b3-5af5-4d67-9c88-f5f92ea905fb" />
@@ -36,6 +37,7 @@ The scan only took about a minute.  But I'd imagine the number of files, users, 
 
 
 # Submission Set Two
+Vulnerabilities Research
 
 Bypass Method:
 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Bypass -Force
@@ -156,4 +158,32 @@ Exploit: Edit a scheduled task before it is run to run malicious code.
 Fix: Properly set the permissions on these tasks so they cannot be edited.
 
 Link: https://support.microsoft.com/en-us/servicing/os/windows/2017/01/ms10-092-vulnerability-in-task-scheduler-could-allow-for-elevation-of-privilege
+
+
+
+# Submission Set Three
+Rerun WinPEAS
+
+Told to Skip
+
+
+
+# Submission Set Four
+msfvenom setup
+
+IP: 10.0.17.23
+Port: 7779
+
+
+
+# Submission Set Five
+msfvenom setup
+
+No submission
+
+
+
+# Submission Set Six
+3 Vulnerabilities
+
 
