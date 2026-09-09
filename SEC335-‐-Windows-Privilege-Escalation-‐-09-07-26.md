@@ -20,6 +20,10 @@ Add-MpPreference -ExclusionPath "C:\Users\champuser\WinPEAS"
 curl -L -O https://github.com/...
 Get-FileHash .\winPEASx64.exe
 
+Later edit,
+Set-MpPreference -DisableRealtimeMonitoring $true
+Use this instead of making a million exclusion zones
+
 Notes:
 I did set the execution policy and checked it repeatedly, but could never get it to work without creating an exclusion zone. The file would simply get purged every few seconds.
 
