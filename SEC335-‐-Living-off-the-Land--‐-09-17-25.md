@@ -140,3 +140,17 @@ Screenshot:
 <img width="983" height="127" alt="Screenshot 2026-09-18 at 2 40 15 AM" src="https://github.com/user-attachments/assets/93b33277-8839-495c-b96d-d6c1922631a1" />
 Revelation: Shows the various drives that my device has.  In my case, it shows two seperate drives, the basic C drive as well as one with an ID of sorts marked as System Reserved that I imagine must be the OS itself?  Regardless, this information could be used by attackers to help determine where important information might be stored.  For example if a device has multiple drives and one is explicitly labeled for database use, then the attacker may specifically target that drive.  
 MITRE: T1082
+
+
+-
+
+-
+
+
+Which binary revealed the most useful information for lateral movement?: If by lateral movement you mean within the network, then ipconfig /all was the definite winner.  It showed all the IPs used in any contexts and what contexts.  I imagine in a more established and active network netstat -ano might show more, but for one this simple ipconfig /all and a simple ping would likely be the most helpful.  
+
+Which binary's output would be most suspicious to a defender?: Of these, I think the wmin volume list would be the most immediately suspicious.  It's an odd way to get your volumes for a typical user, and reveals information that could make it dramatically easier to find more hidden information and drives.  
+
+Why might a threat actor use wmic.exe instead of PowerShell for system queries?: WMIC is a built in tool with many of the queries that you would likely otherwise need a seperate powershell script for.  Additionally, I believe WMIC produces less obvious logs than powershell otherwise would.  
+
+# Task Three:
