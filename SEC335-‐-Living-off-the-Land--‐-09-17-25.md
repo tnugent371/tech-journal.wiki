@@ -77,6 +77,9 @@ Purpose: Deprecated tool to run commands through the WMIC utility
 Abuse: Can be used for process creation and WMI queries
 MITRE: T1047
 
+-
+
+-
 
 Which LOLBin appears in both advisories?: WMIC, ntdsutil, netsh, PowerShell, certutil, dnscmd, ldifde, makecab, net, nltest, systeminfo, tasklist, wevtutil, and xcopy
 
