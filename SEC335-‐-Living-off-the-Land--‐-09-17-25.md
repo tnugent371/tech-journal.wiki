@@ -20,9 +20,6 @@ Living off the Land
 | `wevtutil.exe` | `C:\Windows\System32\wevtutil.exe` | Manages and queries event logs | Can be used to query successful logons or clear logs among other things | T1654 |
 | `wmic.exe` | `C:\Windows\System32\wbem\wmic.exe` | Deprecated tool to run commands through the WMIC utility | Can be used for process creation and WMI queries | T1047 |
 
--
-
--
 
 Which LOLBin appears in both advisories?: WMIC, ntdsutil, netsh, PowerShell, certutil, dnscmd, ldifde, makecab, net, nltest, systeminfo, tasklist, wevtutil, and xcopy
 
