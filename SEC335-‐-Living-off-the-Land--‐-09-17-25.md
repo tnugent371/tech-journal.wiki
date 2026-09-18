@@ -90,3 +90,53 @@ What is the "living off the land" naming convention based on?: It is because the
 
 
 # Task Two: 
+
+
+
+Command: systeminfo  
+Screenshot: 
+<img width="1029" height="772" alt="Screenshot 2026-09-18 at 2 20 36 AM" src="https://github.com/user-attachments/assets/4ee63b4b-3747-4520-a34c-b1394b50659b" />
+Revelation: This command provides essentially all the basic information you could want.  It shows the exact version you are on, which attackers could use for version specific exploits.  It shows your hostname and basic networking information.  It even shows what hardware you are using, which could be used for hardware specific exploitations.  
+MITRE: T1082  
+
+Command: ipconfig /all  
+Screenshot: 
+<img width="698" height="494" alt="Screenshot 2026-09-18 at 2 23 55 AM" src="https://github.com/user-attachments/assets/6f5a44bf-3586-44f5-8dba-f154f9afa474" />
+Revelation: The addresses show where the machine sits on a network, along with the DNS and gateway it's pointing at.  This information could be used both to attack the gateway itself, or to try to place yourself between the device and gateway such to attack the networking system.  
+MITRE: T1016  
+
+Command: net user  
+Screenshot:
+<img width="653" height="184" alt="Screenshot 2026-09-18 at 2 25 55 AM" src="https://github.com/user-attachments/assets/1af7d553-9b0b-4636-a229-e9f04e5e3d46" />
+Revelation: This command shows all user accounts on a device.  This shows the attacker potentially interesting account structure and would likely be used as a preliminary before running other more specific commands on the individual users to identify vulnerabilities.  In this case, there aren't many accounts and they are largely defaults, so there likely aren't any immediately abuseable vulnerabilities.
+MITRE: T1087.001  
+
+Command: quser  
+Screenshot:
+<img width="674" height="89" alt="Screenshot 2026-09-18 at 2 27 10 AM" src="https://github.com/user-attachments/assets/6a3b9937-9e48-483b-83f5-0161709e3e50" />
+Revelation: This command shows all users currently logged in.  Primarily useful to determine if this machine has any other current users that might immediately notice whatever you might be doing to the machine.
+MITRE: T1033
+
+Command: tasklist /v  
+Screenshot:
+<img width="1032" height="778" alt="Screenshot 2026-09-18 at 2 28 25 AM" src="https://github.com/user-attachments/assets/076d2016-0163-46b4-b076-4d4a50f4478e" />
+Revelation: Tasklist shows all currently running processes and who owns them.  Could be useful to see a list of possible anti virus or otherwise protective services and who owns them to allow you to shut them down.  
+MITRE: T1057  
+
+Command: netstat -ano  
+Screenshot:
+<img width="678" height="749" alt="Screenshot 2026-09-18 at 2 30 43 AM" src="https://github.com/user-attachments/assets/da228522-5c3e-41b8-b667-61fb5e1dc05b" />
+Revelation: Shows all active network connections, their state, the attached process, and with who/what ip they're communicating.  Could be used to determine how deeply this device is being monitored, to figure out what devices are linked togeather in one way or another, or to use to execute a MITM attack.  
+MITRE: T1049  
+
+Command: netsh interface portproxy show all  
+Screenshot:
+<img width="449" height="77" alt="Screenshot 2026-09-18 at 2 37 05 AM" src="https://github.com/user-attachments/assets/6313375f-6be1-455f-a915-9d4c6588d292" />
+Revelation: To my understanding, this command would typically show any ports that redirect to another.  In this case, this machine has little on it and no reason to use this, so there aren't any.  However, an attacker might be able to use this to find forwarded traffic where the host its directing to could be important or the traffic itself could be.  Additionally, these ports might be less hardened than others on the system and it may be simpler to direct traffic through them.  
+MITRE: T1090  
+
+Command: wmic volume list brief   
+Screenshot:
+<img width="983" height="127" alt="Screenshot 2026-09-18 at 2 40 15 AM" src="https://github.com/user-attachments/assets/93b33277-8839-495c-b96d-d6c1922631a1" />
+Revelation: Shows the various drives that my device has.  In my case, it shows two seperate drives, the basic C drive as well as one with an ID of sorts marked as System Reserved that I imagine must be the OS itself?  Regardless, this information could be used by attackers to help determine where important information might be stored.  For example if a device has multiple drives and one is explicitly labeled for database use, then the attacker may specifically target that drive.  
+MITRE: T1082
