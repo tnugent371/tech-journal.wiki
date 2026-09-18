@@ -36,7 +36,7 @@ What is the "living off the land" naming convention based on?: It is because the
 Command: systeminfo  
 Screenshot: 
 <img width="1029" height="772" alt="Screenshot 2026-09-18 at 2 20 36 AM" src="https://github.com/user-attachments/assets/4ee63b4b-3747-4520-a34c-b1394b50659b" />
-Revelation: This command provides essentially all the basic information you could want.  It shows the exact version you are on, which attackers could use for version specific exploits.  It shows your hostname and basic networking information.  It even shows what hardware you are using, which could be used for hardware specific exploitations.  
+Revelation: This command provides essentially all the basic information you could want.  It shows the exact version you are on, which attackers could use for version specific exploits.  It shows your hostname and basic networking information.  It even shows what hardware you are using, which could be used for hardware specific exploitations.  This case even shows QEMU, which means it's a VM, and it shows that it only has about 4GB of RAM.  If the attacker simply wanted to simply cause a disruption then they could use this information to slow the machine down to the point of a crash.
 MITRE: T1082  
 
 Command: ipconfig /all  
@@ -94,3 +94,4 @@ Which binary's output would be most suspicious to a defender?: Of these, I think
 Why might a threat actor use wmic.exe instead of PowerShell for system queries?: WMIC is a built in tool with many of the queries that you would likely otherwise need a seperate powershell script for.  Additionally, I believe WMIC produces less obvious logs than powershell otherwise would.  
 
 # Task Three:
+
