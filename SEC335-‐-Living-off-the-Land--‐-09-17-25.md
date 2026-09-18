@@ -85,7 +85,7 @@ Which LOLBin appears in both advisories?: WMIC, ntdsutil, netsh, PowerShell, cer
 
 Why do state-sponsored actors prefer LOLBins over custom malware?:  Malware is going to be quickly flagged in any competent system and likely won't run at all.  These are built in tools that won't be flagged but can still achive much the same goal.
 
-What is the "living off the land" naming convention based on?: It is because these tools are already present where they are working, there is no need to bring anything into the system.
+What is the "living off the land" naming convention based on?: It is because these tools are already present where they are working, there is no need to bring anything into the system.  
 
 
 
