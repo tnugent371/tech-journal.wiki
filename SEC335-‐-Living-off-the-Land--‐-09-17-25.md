@@ -137,3 +137,24 @@ How can regsvr32.exe execute code without writing files to disk?: regsrv32 can b
 Why is msbuild.exe dangerous in environments with .NET installed?: Because msbuild allows users to compile and run arbitrary C code without actually compiling it in a standard way such as via VSCode.
 
 # Task 4:
+
+Command: systeminfo
+Screenshot: <img width="1553" height="1162" alt="Screenshot 2026-09-19 at 12 24 17 AM" src="https://github.com/user-attachments/assets/9baef873-1b0d-44d8-9640-3acb8f5f2b11" />
+
+Command: net user
+Screenshot: <img width="1544" height="1158" alt="Screenshot 2026-09-19 at 12 25 51 AM" src="https://github.com/user-attachments/assets/92c8eba8-0f4c-42a9-a98c-d5ca6325deb1" />
+
+Command: tasklist /v
+Screenshot:
+<img width="1551" height="1163" alt="Screenshot 2026-09-19 at 12 27 14 AM" src="https://github.com/user-attachments/assets/6222cf72-2c7e-4923-bbec-e6af088f6ebb" />
+
+
+Command: wmic process call create "notepad.exe"
+Screenshot: 
+<img width="1540" height="1158" alt="Screenshot 2026-09-19 at 12 28 01 AM" src="https://github.com/user-attachments/assets/7224ff9d-6d53-472f-94e6-e0bfd9f2d022" />
+
+
+Command: certutil -decode C:\temp\encoded.txt C:\temp\decoded.txt
+Screenshot: 
+<img width="1319" height="904" alt="Screenshot 2026-09-19 at 12 28 57 AM" src="https://github.com/user-attachments/assets/a366af98-5f3d-4376-b4a7-6e362561f8fd" />
+
