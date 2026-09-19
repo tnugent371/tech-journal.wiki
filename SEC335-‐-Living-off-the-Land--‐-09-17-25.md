@@ -95,3 +95,22 @@ Why might a threat actor use wmic.exe instead of PowerShell for system queries?:
 
 # Task Three:
 
+
+Command: certutil -decode C:\temp\encoded.txt C:\temp\decoded.txt  
+Screenshot: 
+<img width="565" height="263" alt="Screenshot 2026-09-18 at 8 33 44 PM" src="https://github.com/user-attachments/assets/c362634b-5c2a-4541-b186-69803724e3df" />
+Explanation: Certutil is a legitimate utility that can be used to obfuscate files.  In this case, I decode an encoded file and recover the origianl contents.  This could be abused to manipulate bring in malicious files without them being detected as such, then decode them for use.  Because Certutil is a normal utility, it's execution isn't likely to be flagged and monitored as closely as something might otherwise be.  
+MITRE: T1140  
+
+Command: expand test.cab output.txt
+Screenshot: 
+<img width="495" height="241" alt="Screenshot 2026-09-18 at 9 28 46 PM" src="https://github.com/user-attachments/assets/f40d555c-030b-407f-97ec-dc105173dbdf" />
+Explanation: Expand is a legitimate Windows utility for extracting compressed files.  An attacker could abuse it to extract a payload from an archive using a trusted system binary rather than a custom extraction program.  Modern antivirus can open zips and cabs to detect malicious contents, but using a native Windows utility can reduce the number of new and suspicious files introduced onto the system and potentially blend the activity with more typical activies.
+MITRE: T1140
+
+Command: wmic process call create "notepad.exe"
+Screenshot: 
+<img width="510" height="197" alt="Screenshot 2026-09-18 at 10 26 45 PM" src="https://github.com/user-attachments/assets/04236520-5f56-4ad4-91b1-18c81e472e17" />
+Explanation: Wmic is a normal, though deprecated, tool.  In this case, an attacker could easily use it to execute malicious code on the machine.  Because it is a normal utility, it is likely to blend into typical system logs and whatnot more easily as well.
+MITRE: T1047
+
