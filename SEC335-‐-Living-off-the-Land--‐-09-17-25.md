@@ -158,3 +158,10 @@ Command: certutil -decode C:\temp\encoded.txt C:\temp\decoded.txt
 Screenshot: 
 <img width="1319" height="904" alt="Screenshot 2026-09-19 at 12 28 57 AM" src="https://github.com/user-attachments/assets/a366af98-5f3d-4376-b4a7-6e362561f8fd" />
 
+Threat Report: https://github.com/tnugent371/tech-journal/wiki/Threat-Report
+
+Which LOLBin would be hardest to detect with standard logging?: I think it'd likely be WMIC because I believe many things do typically use WMIC genuinely.  As such simply looking through the logs for any usage of WMIC might end up with you simply overwhelmed with logs.
+
+What is the trade-off between blocking LOLBin execution and breaking legitimate system functionality?:  If you block many LOLBins then parts of the system may simply not function.  These are genuinely useful tools that many built in apps and other functions may build on top of, and many users may use regularly.  So if you outright block them entirely it makes the system as a whole at least a little less useable and useful.
+
+How would you prioritize which LOLBins to monitor first?:  I would prioritize by impact.  The ones that can execute code, mainly regsvt32 where you don't even need to actually have a file for it, would be my highest priorties.  Diagnostics on the system and discovery is important to block to a degree, but has little to no effect if they can very literally just run whatever code they please.
