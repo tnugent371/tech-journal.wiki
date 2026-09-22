@@ -25,6 +25,7 @@ Screenshot shows compressing the enumerations with 7zip, compress-archive, makec
 
 4) Enumeration Script: https://github.com/tnugent371/tech-journal/blob/main/SEC335/enumerate.ps1  
 
+
 # Task Two
 
 1) Meterpreter Session: 
@@ -37,4 +38,27 @@ Screenshot shows compressing the enumerations with 7zip, compress-archive, makec
 <img width="657" height="309" alt="Screenshot 2026-09-21 at 10 58 45 PM" src="https://github.com/user-attachments/assets/eb277611-18ac-4ff5-93bf-b6d2f4083620" />
 Does check out with the according windows files
 
+
+# Task Three
+
+1) Decompression Video: https://drive.google.com/file/d/1ZUEDTDSimdycIYo8QBnEh80ol-BTDf-G/view?usp=sharing
+
+2) Readble File Screenshots:
+<img width="1745" height="967" alt="Screenshot 2026-09-22 at 6 07 35 PM" src="https://github.com/user-attachments/assets/2b4f1fb3-b613-409a-ad88-1ca63721f0c9" />
+Screenshot shows 01_user.txt readable from .tar
+<img width="1851" height="1036" alt="Screenshot 2026-09-22 at 6 08 18 PM" src="https://github.com/user-attachments/assets/8f8ef7da-70bc-4474-b6ac-b04a328d7707" />
+Screenshot shows 01_user.txt readable from .zip
+<img width="1852" height="950" alt="Screenshot 2026-09-22 at 6 09 00 PM" src="https://github.com/user-attachments/assets/5113b05f-3f53-4acd-8966-48711cbec741" />
+Screenshot shows 01_use.txt readable from .cab
+<img width="1846" height="970" alt="Screenshot 2026-09-22 at 6 09 39 PM" src="https://github.com/user-attachments/assets/f34e9c80-24f2-4637-b039-ff7d4bce979e" />
+Screenshot shows 01_user.txt readable from .7z
+
+3) Which archive format produced the smallest file?: 7zip
+
+4) Which compression tool was easiest to use?: The basic zip.  It's a format usable by default on all major OSes and didn't need installation.
+
+
+# Task Four
+
+1) 
 
