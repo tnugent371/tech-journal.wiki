@@ -60,5 +60,4 @@ Screenshot shows 01_user.txt readable from .7z
 
 # Task Four
 
-1) I was unable to get dnscat2 to work due to a ruby error just trying to run it that a friend of mine says she didn't have.  And I could not for the life of me get ptunnel to compile properly.  I do want to figure this out, but I have decided to try again at a later date, likely Wednesday, in favor of sleep.
-
+1 & 2) Alternative Exfil Methods Video: https://drive.google.com/file/d/1f5iTCdAB9tfA7z9RODt7VtihDd0y8rE3/view?usp=sharing
