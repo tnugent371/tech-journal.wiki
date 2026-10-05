@@ -28,3 +28,6 @@ Q1) Antivirus has a difficult time detecting backdoored software because it won'
 Q2) They could distribute this at scale primarily by compromising some typical distribution method for a given software.
 
 Q3) Unsigned and unverified software makes it dramatically easier for backdoors such as this one to exist, and it makes it dramatically harder for a system to detect them.
+
+# Task Three
+
