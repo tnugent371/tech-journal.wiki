@@ -46,3 +46,7 @@ For this I just use the basic zip tool on all common systems and stage it in the
 <img width="631" height="687" alt="Screenshot 2026-10-06 at 12 23 01 AM" src="https://github.com/user-attachments/assets/7ff80da4-ed41-4d29-8b20-632398dd70e0" />
 
 # Phase Three
+
+Method: SMTP  
+Why: Emails are widely common on a corporate network, and it can be very difficult to filter out a random zip file as something that should not leave the network.
+Detection: Largely packet destination tracking, deep packet examination, and simply preventing devices from emailing those outside of the network.  Deep packet examination is likely the most important if your mail server is in any way accessible outside the network, and would mostly mean having an automated system strictly search and flag anything that might be property or information that should not leave the network or be otherwise shared.  
