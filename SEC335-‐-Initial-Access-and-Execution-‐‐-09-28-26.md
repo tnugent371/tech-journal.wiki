@@ -31,3 +31,40 @@ Q3) Unsigned and unverified software makes it dramatically easier for backdoors 
 
 # Task Three
 
+1. getuid
+MITRE: T1033
+Explanation: Identifies the device and user the current session is operating through.
+
+2. sysinfo
+MITRE: T1082
+Explanation: Provides info about the compromised system.  Largely would be used to know what architecture and operating system someone is working with in order to plan further actions.
+
+3. ps
+MITRE: T1057
+Explanation: Lists currently running processes.  This information could be used to determine what antiviruses or other detection methods are currently deployed on the system, or it could be used as I do to migrate to a different context.
+
+4. netstat -an
+MITRE: T1049
+Explanation: Displays active network connections and listening ports.  Largely useful to determine if a given system could be used for lateral movement or if there might be any interesting information being transfered.
+
+5. pwd
+MITREL: T1083
+Explanation: Tells the attacker the current directory.  Could be used to determine the next path of action.
+
+6. ls
+MITRE: T1083
+Explanation: Displays files and directories in the current directory.  Can reveal potentially interesting files within the current accessible directory.
+
+7. getprivs
+MITRE: T1069
+Explanation: Displays the currently accessible permissions.  Allows the attacker to assess what they are currently capable of within a system and plan further moves.
+
+8. route
+MITRE: T1016
+Explanation: Displays system routing information.  Can be used to determine what is reachable from the compromised machine and possibly look for lateral movement.
+
+9. whoami
+MITRE: T1033
+Explanation: Tells the account from which the current window is operating.  An attacker can use this to determine if the current window is elevated or is of any interest.
+
+Screenshare & 9 Commands: https://drive.google.com/file/d/1quBA5qOV1ohSDLDR2V7L4DX5Zx76x1nI/view?usp=sharing
