@@ -75,3 +75,17 @@ Q3) Netstat -an showed the most important info specifically for lateral movement
 Q4) Getuid confirms the infiltration was successful because it shows us what actual computer we are connected to/on instead of just IP along with a username.  
 
 # Task Four
+
+1) https://drive.google.com/file/d/1XzqUuskFnUYKTDhItJK5lUpl6eJvytrN/view?usp=sharing
+
+2) RDP provides attackers with direct and full access to a system the same as they would get with just logging in on a normal monitor.  This allows them to see everything within the system and, in some cases, opens lateral movement by using it as a new point of operations from which to interact with the network.
+
+3) MITRE T1021.001
+
+Q1) RDP provides full visual access and interaction to a system while Meterpreter is restricted to largely CLI.
+
+Q2) RDP allows an attacker to actually interact with the graphical environment rather than simply allowing them to watch and monitor.
+
+Q3) Largely any unexpected connections to 3389 would indicate unauthorized RDP access.  However, you might also watch logins as well.
+
+Q4) The simplest method to secure RDP is simply to disable it when it is not needed, or by restricting its use to specific scenarios and users.  You can also use a firewall to restrict where people can actually RDP from, as champlain does.
