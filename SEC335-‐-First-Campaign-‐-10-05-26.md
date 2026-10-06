@@ -19,3 +19,30 @@ Commands: sysinfo, getuid, whoami
 
 # Phase Two
 
+1. getuid
+<img width="363" height="58" alt="Screenshot 2026-10-06 at 12 05 46 AM" src="https://github.com/user-attachments/assets/ec208350-7f21-4358-b65e-685be6af188f" />
+Displays the system name and current username
+
+2. sysinfo
+<img width="450" height="149" alt="Screenshot 2026-10-06 at 12 06 40 AM" src="https://github.com/user-attachments/assets/cdeac652-affd-4d7e-a98f-11349871610a" />
+Most importantly displays the device name, operating system, and architecture.
+
+3. ps
+<img width="261" height="482" alt="Screenshot 2026-10-06 at 12 07 42 AM" src="https://github.com/user-attachments/assets/31a58a4f-bcd2-48b2-9e6e-2c5ebe4ca895" />
+Dispalys a list of all currently running processes.
+
+4. getprivs
+<img width="270" height="245" alt="Screenshot 2026-10-06 at 12 08 16 AM" src="https://github.com/user-attachments/assets/01c981fc-117f-4c5f-8e8c-2e328d4cac26" />
+Shows all interesting privileges of the current user.
+
+5. route
+<img width="657" height="473" alt="Screenshot 2026-10-06 at 12 08 49 AM" src="https://github.com/user-attachments/assets/c1377623-345b-4a84-afa2-b9051c1fd59b" />
+Displays all active network connections.
+
+My custom enumeration script gathers a variety of data on the compromised device, with each command outputting to a different file.  Then I simply compress everything to zip before exfil.
+
+For this I just use the basic zip tool on all common systems and stage it in the home directory for the exposed account for easy access.
+
+<img width="631" height="687" alt="Screenshot 2026-10-06 at 12 23 01 AM" src="https://github.com/user-attachments/assets/7ff80da4-ed41-4d29-8b20-632398dd70e0" />
+
+# Phase Three
