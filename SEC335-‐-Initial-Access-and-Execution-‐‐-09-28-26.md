@@ -68,3 +68,10 @@ MITRE: T1033
 Explanation: Tells the account from which the current window is operating.  An attacker can use this to determine if the current window is elevated or is of any interest.
 
 Screenshare & 9 Commands: https://drive.google.com/file/d/1quBA5qOV1ohSDLDR2V7L4DX5Zx76x1nI/view?usp=sharing
+
+Q1) Reverse HTTPS is dramatically more common traffic and thus it's far easier to blend into typical traffic or just otherwise be unseen in the flood of packets.
+Q2) Using a non-default port makes the activity less notcieable or at least less obvious.  Like, since Metasploit typically uses 4444, avoid it since it is too easy to detect.
+Q3) Netstat -an showed the most important info specifically for lateral movement because it shows ports and connections already established on the compromised system.
+Q4) Getuid confirms the infiltration was successful because it shows us what actual computer we are connected to/on instead of just IP along with a username.
+
+# Task Four
