@@ -3,7 +3,7 @@ Lab initially written in my own formatting as I didn't see the bit at the bottom
 # Penetration Test Report: First Campaign
 
 **Course:** SEC-335  
-**Date:** October 1, 2026  
+**Date:** October 5, 2026  
 **Tester:** Trevor Nugent  
 **Target Host:** DESKTOP-64LA2VE — Windows 10 Workstation (user `champuser`)  
 **C2 / Attacker Host:** Kali Linux (`10.0.17.23`)  
