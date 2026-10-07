@@ -2,18 +2,18 @@ Lab initially written in my own formatting as I didn't see the bit at the bottom
 
 # Penetration Test Report: First Campaign
 
-**Course:** SEC-335
-**Date:** October 1, 2026
-**Tester:** Trevor Nugent
-**Target Host:** DESKTOP-64LA2VE — Windows 10 Workstation (user `champuser`)
-**C2 / Attacker Host:** Kali Linux (`10.0.17.23`)
-**Objective:** Simulate a Red Team operation covering initial access, host enumeration, non-standard data exfiltration, and local privilege escalation, and assess detection coverage.
+**Course:** SEC-335  
+**Date:** October 1, 2026  
+**Tester:** Trevor Nugent  
+**Target Host:** DESKTOP-64LA2VE — Windows 10 Workstation (user `champuser`)  
+**C2 / Attacker Host:** Kali Linux (`10.0.17.23`)  
+**Objective:** Simulate a Red Team operation covering initial access, host enumeration, non-standard data exfiltration, and local privilege escalation, and assess detection coverage.  
 
 ---
 
 ## 1. Executive Summary
 
-This assessment established a foothold on a Windows 10 workstation as a standard user (`champuser`) using valid credentials, performed host reconnaissance with native Meterpreter modules and a custom enumeration script, exfiltrated the staged data over a non-standard channel (SMTP) to evade web-traffic monitoring, and escalated from standard user to `NT AUTHORITY\SYSTEM` by abusing the `AlwaysInstallElevated` misconfiguration. The Sysmon review confirmed the full activity chain in the process-creation logs. The findings point to a need for stricter application/installer control (removing `AlwaysInstallElevated`), encryption and monitoring of staged data, and tighter egress filtering.
+This assessment gained access to a windows device, performed host reconnaissance with native Meterpreter modules and a custom enumeration script, exfiltrated the staged data over a non-standard channel (SMTP) to evade web-traffic monitoring, and escalated from standard user to `NT AUTHORITY\SYSTEM` by abusing the `AlwaysInstallElevated` misconfiguration. The Sysmon review confirmed the full activity chain in the process-creation logs. The findings point to a need for stricter application/installer control (removing `AlwaysInstallElevated`), encryption and monitoring of staged data, and tighter egress filtering.
 
 ---
 
