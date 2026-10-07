@@ -1,4 +1,4 @@
-Lab initially written in my own formatting as I didn't see the bit at the bottom.  This is the result of telling Claude to format my original work into the provided template.  I've edited as much of it as I can to match my own work, however, I may have missed some that it may have changed without my knowledge.  My initial work can be found here: https://github.com/tnugent371/tech-journal/wiki/olfdirst
+Lab initially written in my own formatting as I didn't see the bit at the bottom.  This is the result of telling Claude to format my original work into the provided template.  I've edited the important bits that are actual submissions to more match my actual work, though I may have missed some that it may have changed without my knowledge.  It is also worth noting I have not removed the majority of it's informative segments, though they were fact-checked.  My initial work can be found here: https://github.com/tnugent371/tech-journal/wiki/olfdirst
 
 # Penetration Test Report: First Campaign
 
