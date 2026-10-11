@@ -1,4 +1,4 @@
-Lab initially written in my own formatting as I didn't see the bit at the bottom.  This is the result of telling Claude to format my original work into the provided template.  I've edited the important bits that are actual submissions to more match my actual work, though I may have missed some that it may have changed without my knowledge.  It is also worth noting I have not removed the majority of it's informative segments, though they were fact-checked.  My initial work can be found here: https://github.com/tnugent371/tech-journal/wiki/olfdirst
+Lab was initially written in my own formatting as I didn't see the bit at the bottom.  This is the result of telling Claude to format my original work into the provided template.  I made sure to go over it and remove the bits it created itself, though I may have missed some that it may have changed more slightly without my knowledge.  My initial work can be found here: https://github.com/tnugent371/tech-journal/wiki/olfdirst
 
 # Penetration Test Report: First Campaign
 
@@ -13,7 +13,7 @@ Lab initially written in my own formatting as I didn't see the bit at the bottom
 
 ## 1. Executive Summary
 
-This assessment gained access to a windows device, performed host reconnaissance with native Meterpreter modules and a custom enumeration script, exfiltrated the staged data over a non-standard channel (SMTP) to evade web-traffic monitoring, and escalated from standard user to `NT AUTHORITY\SYSTEM` by abusing the `AlwaysInstallElevated` misconfiguration. The Sysmon review confirmed the full activity chain in the process-creation logs. The findings point to a need for stricter application/installer control (removing `AlwaysInstallElevated`), encryption and monitoring of staged data, and tighter egress filtering.
+Worked to gain access to a Windows machine before performing reconnaissance on that system and exfiltrating the gathered information, before using it to create a new access point with administrator privileges.
 
 ---
 
@@ -56,7 +56,7 @@ exploit
 
 **Chosen vector — Option B: Darknet Credential Simulation.**
 
-Valid `champuser` credentials were obtained from a simulated compromised darknet database. The attacker authenticated to the Windows 10 host over RDP (graphical login) using those stolen credentials, then used the command line to download the RAT binary from the C2 server with `scp` over SSH and execute it, establishing a Meterpreter session as the standard user.
+The attacker authenticated to the Windows 10 host over RDP using those stolen credentials, then used the command line to download the RAT binary from the C2 server with `scp` over SSH and execute it, establishing a Meterpreter session as the standard user.
 
 **Session output — field definitions.** The `sessions` output displays the following fields for each session:
 
@@ -117,14 +117,8 @@ Foothold confirmed as the standard user `champuser` via `getuid`:
 
 **Method:** SMTP (email).
 
-**Technical justification.** Email over SMTP is ubiquitous on corporate networks, so outbound mail traffic is expected and rarely blocked wholesale. Because the exfiltration rides a legitimately permitted protocol rather than HTTP/HTTPS web traffic, it avoids the web proxies, TLS-inspection appliances, and URL-filtering controls that typically watch browser-style traffic. A small archive attached to an outbound message is difficult to distinguish from ordinary business correspondence.
-
-**How an organization could detect it:**
-
-* **Destination/recipient tracking** — flag or block mail sent to external (non-corporate) domains, especially from hosts/accounts that don't normally send outbound mail.
-* **Deep packet / content inspection** — a DLP system inspecting mail bodies and attachments for sensitive patterns, file types, or classification markings. This matters most when the mail server is reachable from outside the network.
-* **Attachment/archive policy** — detect and quarantine unexpected archive attachments (e.g., `.zip`) and anomalous attachment sizes or volumes.
-* **Egress restriction** — force all mail through a monitored relay and block direct SMTP egress (ports 25/465/587) from workstations.
+**Technical justification.** Emails are widely common on a corporate network, and it can be very difficult to filter out a random zip file as something that should not leave the network.  
+Detection: Largely packet destination tracking, deep packet examination, and simply preventing devices from emailing those outside of the network. Deep packet examination is likely the most important if your mail server is in any way accessible outside the network, and would mostly mean having an automated system strictly search and flag anything that might be property or information that should not leave the network or be otherwise shared.
 
 **Verification on C2 (decompress):**
 ```bash
