@@ -105,7 +105,7 @@ Foothold confirmed as the standard user `champuser` via `getuid`:
 **5. route** — Displays active network connections.
 <img width="657" height="473" alt="route" src="https://github.com/user-attachments/assets/c1377623-345b-4a84-afa2-b9051c1fd59b" />
 
-**Custom enumeration script.** The custom script (`enumerate.ps1`) gathers a range of system data on the compromised host — `whoami /all`, `net user`, `net localgroup Administrators`, `net session`, and related checks — writing each command's output to a separate file. These output files are then compressed into a single archive prior to exfiltration.
+**Custom enumeration script.**  `enumerate.ps1` gathers system data on target system with whoami /all`, `net user`, `net localgroup Administrators`, `net session`, and related checks, creating a file for each output.
 
 **Compression / staging.** The data was compressed into a `.zip` archive using the built-in `tar` utility (`tar -a -c -f enumerations_zip.zip "C:\temp\enumerations"`) and staged for exfiltration.
 
@@ -135,14 +135,14 @@ unzip enumerations_zip.zip -d enumerations
 
 **CVE identifier.** None. `AlwaysInstallElevated` is a **policy misconfiguration**, not a software defect, so it carries no CVE. It maps to **MITRE ATT&CK T1548 – Abuse Elevation Control Mechanism** (Windows Installer elevated-privileges policy abuse).
 
-**Root cause.** Two registry values enable the behavior — one in the machine hive and one in the user hive:
+**Root cause.** Incorrectly set registry values (or at least invalid for any slightly public environment):
 ```text
 HKLM\SOFTWARE\Policies\Microsoft\Windows\Installer\AlwaysInstallElevated = 1
 HKCU\SOFTWARE\Policies\Microsoft\Windows\Installer\AlwaysInstallElevated = 1
 ```
-When **both** are set to `1`, the Windows Installer service runs `.msi` packages in the `NT AUTHORITY\SYSTEM` context regardless of which user launched them. The intent was to let standard users install approved software; the side effect is that any user-supplied `.msi` executes with full SYSTEM privileges.
+Windows Installer service runs `.msi` packages in the `NT AUTHORITY\SYSTEM` context regardless of who is the one installing them.
 
-**Exploit mechanism / how it bypasses controls.** An attacker crafts a malicious `.msi` whose payload is a SYSTEM-context callback. When a standard user launches it, the elevation is granted by the Installer service itself — no memory-safety bug or privilege-check exploit is needed; the OS behaves exactly as the misconfigured policy dictates. This sidesteps the normal standard-user boundary because the privileged action is performed by a trusted system service rather than by the attacker's own token.
+**Exploit mechanism / how it bypasses controls.** An attacker crafts a malicious `.msi` whose payload is a SYSTEM-context callback. When a standard user launches it, the elevation is granted by the Installer service itself.
 
 **Link to Phase 2 enumeration.** The Phase 2 enumeration established that `champuser` held no administrative group membership (`net localgroup Administrators`), and `local_exploit_suggester` then reported `alwaysinstallelevated` as a viable candidate. With no admin path available, the misconfigured installer policy was the reliable route from standard user to SYSTEM.
 
@@ -152,7 +152,7 @@ use post/multi/recon/local_exploit_suggester
 
 <img width="813" height="295" alt="local_exploit_suggester alwaysinstallelevated" src="https://github.com/user-attachments/assets/44a59810-2144-4f42-9f6d-2c1ae7338157" />
 
-**Verification on target.** The Sysmon logs confirm the escalation: `champuser` invoked `msiexec /quiet /qn /i setup.msi`, which was immediately followed by `msiexec.exe` executing as `NT AUTHORITY\SYSTEM` (the `-Embedding` installer service) — i.e., the user-launched `.msi` ran with SYSTEM privileges. (See Phase 5 table.)
+**Verification on target.** The Sysmon logs confirm the escalation: `champuser` invoked `msiexec /i setup.msi`, which was immediately followed by `msiexec.exe` executing as `NT AUTHORITY\SYSTEM`
 
 ---
 
