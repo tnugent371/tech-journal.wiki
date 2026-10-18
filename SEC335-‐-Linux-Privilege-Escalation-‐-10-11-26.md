@@ -32,3 +32,16 @@ Screenshot shows results from ls, ss, hostname, rootshell, and id
 Screenshot shows elevation with find, then a hostname and id to prove said elevation to root.
 
 # Phase Three
+
+<img width="669" height="160" alt="Screenshot 2026-10-18 at 11 24 55 AM" src="https://github.com/user-attachments/assets/7f126cb6-fb45-4bf8-939f-92a822f97baa" />
+Screenshot shows elevation with a cron job, then an id to prove said elevation.
+
+# Phase Four
+
+<img width="670" height="160" alt="Screenshot 2026-10-18 at 11 27 11 AM" src="https://github.com/user-attachments/assets/b026a087-781b-4b5e-ab01-98497498513f" />
+Screenshot shows elevation with a cron job, then an id to prove said elevation.
+
+# Phase Five
+
+<img width="661" height="171" alt="Screenshot 2026-10-18 at 11 28 20 AM" src="https://github.com/user-attachments/assets/0b771afb-29f2-4616-b999-f7b02fb5403b" />
+Screenshot shows elevation with ls, then an id to prove said elevation.
