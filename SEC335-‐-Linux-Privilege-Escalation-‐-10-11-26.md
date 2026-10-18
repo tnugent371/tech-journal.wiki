@@ -47,3 +47,8 @@ Screenshot shows elevation with a cron job, then an id to prove said elevation.
 Screenshot shows elevation with ls, then an id to prove said elevation.
 
 # Phase Six
+
+<img width="693" height="899" alt="Screenshot 2026-10-18 at 11 33 46 AM" src="https://github.com/user-attachments/assets/f0544e8d-4b91-4940-beca-dcfd75f1f653" />
+Screenshot showing script in MOD, relog, and then elevation with an id.  Not sure why ls is still returning an error but I was still able to elevate so I think it's fine?
+
+# Phase Seven
