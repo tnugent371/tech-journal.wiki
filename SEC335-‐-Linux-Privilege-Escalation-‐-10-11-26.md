@@ -27,3 +27,8 @@ V7 | /opt/lab/bin/python3 runs with owner perms
 Screenshot shows results from ls, ss, hostname, rootshell, and id
 
 # Phase Two
+
+<img width="550" height="151" alt="Screenshot 2026-10-18 at 11 23 03 AM" src="https://github.com/user-attachments/assets/1d5682e3-f551-4f7a-a242-8dda2d74a740" />
+Screenshot shows elevation with find, then a hostname and id to prove said elevation to root.
+
+# Phase Three
