@@ -23,4 +23,7 @@ V7 | /opt/lab/bin/python3 runs with owner perms
 
 # Phase One
 
+<img width="749" height="448" alt="Screenshot 2026-10-18 at 11 19 29 AM" src="https://github.com/user-attachments/assets/a78ef62f-b8c4-4417-a6e2-37eacad7749a" />
+Screenshot shows results from ls, ss, hostname, rootshell, and id
 
+# Phase Two
