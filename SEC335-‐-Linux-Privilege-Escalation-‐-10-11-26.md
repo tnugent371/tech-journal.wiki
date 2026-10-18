@@ -43,5 +43,7 @@ Screenshot shows elevation with a cron job, then an id to prove said elevation.
 
 # Phase Five
 
-<img width="661" height="171" alt="Screenshot 2026-10-18 at 11 28 20 AM" src="https://github.com/user-attachments/assets/0b771afb-29f2-4616-b999-f7b02fb5403b" />
+<img width="656" height="197" alt="Screenshot 2026-10-18 at 11 29 51 AM" src="https://github.com/user-attachments/assets/71968295-c922-41c5-8ac8-83357e37b10e" />
 Screenshot shows elevation with ls, then an id to prove said elevation.
+
+# Phase Six
