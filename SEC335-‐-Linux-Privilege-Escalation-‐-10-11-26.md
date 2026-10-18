@@ -52,3 +52,6 @@ Screenshot shows elevation with ls, then an id to prove said elevation.
 Screenshot showing script in MOD, relog, and then elevation with an id.  Not sure why ls is still returning an error but I was still able to elevate so I think it's fine?
 
 # Phase Seven
+
+<img width="734" height="76" alt="Screenshot 2026-10-18 at 11 36 05 AM" src="https://github.com/user-attachments/assets/e6f18e14-0725-46b7-8d8d-3504efc4cc8a" />
+Screenshot shows elevation with python, then an id to prove said elevation.
