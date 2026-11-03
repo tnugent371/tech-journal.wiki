@@ -15,4 +15,8 @@ Task 2 Table:
 | getuid | Yes | Seems the same as windows |
 | sysinfo | Yes | Same as windows |
 
+Task 3 Video:
+https://youtu.be/BZzLIICsoWc
 
+Task 4 Screenshot:
+<img width="1889" height="656" alt="Screenshot 2026-11-03 at 12 16 23 PM" src="https://github.com/user-attachments/assets/1c7089ef-3ab1-4db4-99c8-2fc341a35ccb" />
