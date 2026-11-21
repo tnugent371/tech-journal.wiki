@@ -16,7 +16,7 @@ Based on the password in /install-notes, root password for mysql is blank
 Find tables with mysql -u root -D oas -e 'show tables;'  
 Then dump the user table with mysql -u root -e "select * from oas.t_user_data;"  
 <img width="1616" height="421" alt="Screenshot 2026-11-21 at 12 44 29 PM" src="https://github.com/user-attachments/assets/46ba01ae-51a2-42ed-8197-6fb8cd811b71" />  
-These are all in plaintext and can be used to freely login (or are a short hash  
+These are all in plaintext and can be used to freely login (or are a short hash)  
 <img width="1912" height="1074" alt="Screenshot 2026-11-21 at 12 45 07 PM" src="https://github.com/user-attachments/assets/fc2bc33a-a231-4fa3-911f-5249bec9eaf5" />  
 Root cause: the ping tool concatenates input into a shell command with no sanitization, giving arbitrary command execution as www-data. Impact: full remote code execution and a complete dump of every user's credentials.  
 
