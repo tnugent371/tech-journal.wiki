@@ -4,9 +4,10 @@ Attacking AD
 
 # Setup 
   
+Kali VM has proper connectivity  
+
 <img width="474" height="341" alt="Screenshot 2026-12-11 at 12 28 16 PM" src="https://github.com/user-attachments/assets/23b86d45-8ee8-49e6-bdf5-4e7c24c3d373" />  
 
-Kali VM has proper connectivity  
 Kerberos enables ticket based requests and attacks  
 LDAP allows for enumeration into the AD itself  
 SMB allows for file sharing and remote access  
