@@ -3,8 +3,7 @@ SEC - 335
 Attacking AD
 
 
-1. 
-<img width="474" height="341" alt="Screenshot 2026-12-11 at 12 28 16 PM" src="https://github.com/user-attachments/assets/23b86d45-8ee8-49e6-bdf5-4e7c24c3d373" />  
+1. <img width="474" height="341" alt="Screenshot 2026-12-11 at 12 28 16 PM" src="https://github.com/user-attachments/assets/23b86d45-8ee8-49e6-bdf5-4e7c24c3d373" />  
 Kali VM has proper connectivity  
 Kerberos enables ticket based requests and attacks  
 LDAP allows for enumeration into the AD itself  
@@ -14,10 +13,8 @@ IP set properly
 2. <img width="633" height="800" alt="Screenshot 2026-12-11 at 12 59 01 PM" src="https://github.com/user-attachments/assets/c700fae7-9bb9-491d-8218-3c0d041717c1" />  
 The PAC claims identity of user  
 
-3. 
-<img width="1277" height="297" alt="Screenshot 2026-12-11 at 1 08 04 PM" src="https://github.com/user-attachments/assets/02c54f2c-a113-46bc-9341-65db90f5ce70" />  
-4. 
-<img width="1716" height="801" alt="Screenshot 2026-12-11 at 1 11 58 PM" src="https://github.com/user-attachments/assets/70d05c08-f735-485f-87c4-a8a6b318ac7c" />  
+3. <img width="1277" height="297" alt="Screenshot 2026-12-11 at 1 08 04 PM" src="https://github.com/user-attachments/assets/02c54f2c-a113-46bc-9341-65db90f5ce70" />  
+4. <img width="1716" height="801" alt="Screenshot 2026-12-11 at 1 11 58 PM" src="https://github.com/user-attachments/assets/70d05c08-f735-485f-87c4-a8a6b318ac7c" />  
 
 5. 
 <img width="1842" height="1033" alt="Screenshot 2026-12-11 at 1 16 03 PM" src="https://github.com/user-attachments/assets/ab010462-c970-409d-8a12-644fdb2faf82" />  
